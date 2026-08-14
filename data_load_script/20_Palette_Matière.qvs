@@ -1,0 +1,75 @@
+///$tab 20_Palette_Matière
+// Definition de la palette de base 24 couleurs + 24 avec éclaircissemnt 25%
+Map_Palette48:
+MAPPING LOAD * INLINE [
+ColorIndex, Color
+1,  #0F5568
+2,  #7EC8D4
+3,  #2A6F97
+4,  #C6DCEB
+5,  #2E8E7E
+6,  #F39D7A
+7,  #3F5870
+8,  #8E80B7
+9,  #1FA7A1
+10, #E9C46A
+11, #C45D8C
+12, #6D9BBF
+13, #147F8A
+14, #FFB886
+15, #1E3D59
+16, #7E5BA6
+17, #52B6B4
+18, #F4A261
+19, #4D6D86
+20, #8FD1C4
+21, #C18F3D
+22, #A3BBD9
+23, #E07A9A
+24, #5B7F9E
+25, #4B808E
+26, #9ED6DF
+27, #5F93B1
+28, #D4E5F0
+29, #62AA9E
+30, #F6B69B
+31, #6F8294
+32, #AAA0C9
+33, #57BDB8
+34, #EED38F
+35, #D386A9
+36, #92B4CF
+37, #4F9FA7
+38, #FFCAA4
+39, #566E82
+40, #9E84BC
+41, #7DC8C7
+42, #F7B988
+43, #7A92A4
+44, #ABDCD3
+45, #D0AB6E
+46, #BACCE2
+47, #E89BB3
+48, #849FB6
+];
+
+//Récupration de la liste des matières
+Tmp_Matiere:
+LOAD DISTINCT
+    [Type matière]
+Resident TYPE_MATIERE
+Order By  [Type matière];
+
+MatiereColor:
+LOAD
+    [Type matière],
+    RowNo() as ColorIndex,
+
+    ApplyMap(
+        'Map_Palette48',
+        Mod(RowNo() - 1, 24) + 1
+    ) as _Matière_Couleur
+
+Resident Tmp_Matiere;
+
+DROP TABLE Tmp_Matiere;

@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "a1f6e1f3-22e5-4717-b18c-931953d27160",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vQVDPath_Transform",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "lib://MJ_MJGV_Folder/1-QVD/2-Transform",
+  "qIsScriptCreated": true
+}

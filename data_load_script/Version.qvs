@@ -1,0 +1,17 @@
+///$tab Version
+//============================================================================== 
+
+// App Name:	Dele.GO Statistiques 
+
+// Author:		Maxime Gerard, Michael Laenen
+
+// Created:		July, 2026 
+
+// Purpose:		Dashboard  Statistiques pour les affaires du contentieux administratif 
+//              Donnes du plateforme Dele.GO
+// Modified :	01 07 2026 – Création des visuels 
+
+//============================================================================== 
+//v1.0.0 - 20260807 - Michael laenen - Déploiement en UAT
+//v1.1.0 - 20260810 - Michael laenen - Correction Menu Navigation + Section Access
+//v1.1.1 - 20260810 - Michael laenen - Add vizs to Master items + some title corrections

@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "fcbcc06e-c411-4534-a2a3-0227900612e3",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vRoot",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "lib://MJ_MJGV_Folder",
+  "qIsScriptCreated": true
+}

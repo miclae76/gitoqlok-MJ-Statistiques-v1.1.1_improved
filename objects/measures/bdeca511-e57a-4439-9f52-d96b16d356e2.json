@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "bdeca511-e57a-4439-9f52-d96b16d356e2",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Jugements MY",
+    "qDef": "{<Année={\"$(=Max(Année))\"}>} [# Jugements]",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Jugements '&Only(Année)",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "#,##0",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "# Jugements MY",
+    "description": "Nombre de jugements dans l'année en cours, respectivement l'année filtrée.",
+    "tags": []
+  }
+}

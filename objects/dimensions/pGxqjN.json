@@ -1,0 +1,26 @@
+{
+  "qInfo": {
+    "qId": "pGxqjN",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Type matière"
+    ],
+    "qFieldLabels": [
+      "Type matière"
+    ],
+    "qAlias": "Type matière",
+    "title": "Type matière",
+    "coloring": {
+      "changeHash": "0.02239855286267678",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Type matière",
+    "description": "",
+    "tags": []
+  }
+}

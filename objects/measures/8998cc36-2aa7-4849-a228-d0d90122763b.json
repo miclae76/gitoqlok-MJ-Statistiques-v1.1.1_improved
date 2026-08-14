@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "8998cc36-2aa7-4849-a228-d0d90122763b",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "Durée Moy. Traitement AC incl.",
+    "qDef": "avg({<Année={\"<=$(=max(Année))\"},Année=, [MoisAnnée]=,Mois=>} [Date décision définitif]-[Date de création])",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='Durée moyenne de traitement'",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "#,##0 jours",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": false,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "Durée Moy. Traitement AC incl.",
+    "description": "Durée moyenne de traitement d’une affaire du contentieux administratif pour l’année en cours, respectivement l’année filtrée.\nLe calcul se fait sur base de la date de création de l’affaire et la date de la décision définitive",
+    "tags": []
+  }
+}

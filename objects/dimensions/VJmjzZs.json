@@ -1,0 +1,27 @@
+{
+  "qInfo": {
+    "qId": "VJmjzZs",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Décision definitive d'affaire"
+    ],
+    "qFieldLabels": [
+      "Décision définitive"
+    ],
+    "qLabelExpression": "='Décision définitive'",
+    "qAlias": "Décision définitive",
+    "title": "Décision définitive",
+    "coloring": {
+      "changeHash": "0.692496666159997",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Décision définitive",
+    "description": "",
+    "tags": []
+  }
+}

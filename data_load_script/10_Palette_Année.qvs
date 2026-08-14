@@ -1,0 +1,33 @@
+///$tab 10_Palette_Année
+SET hideprefix='_';
+
+// 1. Récupérer l'année maximale
+TmpMaxYear:
+LOAD
+    Max(Année) as MaxYear,
+    count(DISTINCT [Année]) as CountYear
+Resident PeriodicSnapshots;
+
+LET vMaxYear = Peek('MaxYear', 0, 'TmpMaxYear');
+LET vCountYear = Peek('CountYear', 0, 'TmpMaxYear');
+
+DROP TABLE TmpMaxYear;
+
+// 2. Générer dynamiquement les couleurs des N dernières années
+Map_YearColor:
+MAPPING LOAD * INLINE [
+Offset, Color
+0, '#cfdbdf'
+1, '#a0b8c0'
+2, '#7396a2'
+3, '#467585'
+4, '#0F5568'
+];
+
+// 3. Générer les N années
+YearColor:
+LOAD
+    $(vMaxYear) - IterNo() + 1 as Année,
+    ApplyMap('Map_YearColor', (5 - $(vCountYear)) + IterNo() - 1) as _Année_Couleur
+AutoGenerate 1
+While IterNo() <= $(vCountYear);

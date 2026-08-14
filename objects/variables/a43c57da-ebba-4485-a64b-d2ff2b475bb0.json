@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "a43c57da-ebba-4485-a64b-d2ff2b475bb0",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vReloadTime",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "Now()",
+  "qIsScriptCreated": true
+}

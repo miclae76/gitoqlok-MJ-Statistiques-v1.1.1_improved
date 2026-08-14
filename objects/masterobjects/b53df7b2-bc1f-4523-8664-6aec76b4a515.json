@@ -1,0 +1,247 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "b53df7b2-bc1f-4523-8664-6aec76b4a515",
+      "qType": "masterobject"
+    },
+    "qMetaDef": {
+      "title": "KPI - Durée moy. traitement",
+      "description": "",
+      "tags": []
+    },
+    "qHyperCubeDef": {
+      "qDimensions": [],
+      "qMeasures": [
+        {
+          "qLibraryId": "8998cc36-2aa7-4849-a228-d0d90122763b",
+          "qDef": {
+            "qTags": [],
+            "qGrouping": "N",
+            "qAccumulate": 0,
+            "qActiveExpression": 0,
+            "qExpressions": [],
+            "autoSort": true,
+            "cId": "HLSvbe",
+            "numFormatFromTemplate": true,
+            "measureAxis": {
+              "min": 0,
+              "max": 100
+            },
+            "conditionalColoring": {
+              "useConditionalColoring": false,
+              "singleColor": 3,
+              "paletteSingleColor": {
+                "index": 1,
+                "color": "#ffffff"
+              },
+              "segments": {
+                "limits": [],
+                "paletteColors": [
+                  {
+                    "index": 6
+                  }
+                ]
+              },
+              "useBaseColors": false
+            },
+            "quarantine": {
+              "qNumFormat": {},
+              "isCustomFormatted": false
+            }
+          },
+          "qSortBy": {
+            "qSortByNumeric": -1,
+            "qSortByLoadOrder": 1,
+            "qExpression": {}
+          },
+          "qAttributeExpressions": [],
+          "qAttributeDimensions": [],
+          "qCalcCond": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qTrendLines": [],
+          "qMiniChartDef": {
+            "qSortBy": {
+              "qExpression": {}
+            },
+            "qOtherTotalSpec": {
+              "qOtherMode": "OTHER_OFF",
+              "qOtherCounted": {},
+              "qOtherLimit": {},
+              "qOtherLimitMode": "OTHER_GT_LIMIT",
+              "qForceBadValueKeeping": true,
+              "qApplyEvenWhenPossiblyWrongResult": true,
+              "qOtherSortMode": "OTHER_SORT_DESCENDING",
+              "qTotalMode": "TOTAL_OFF",
+              "qReferencedExpression": {}
+            },
+            "qMaxNumberPoints": -1,
+            "qAttributeExpressions": []
+          }
+        }
+      ],
+      "qInterColumnSortOrder": [
+        0
+      ],
+      "qSuppressMissing": true,
+      "qInitialDataFetch": [
+        {
+          "qLeft": 0,
+          "qTop": 0,
+          "qWidth": 500,
+          "qHeight": 10
+        }
+      ],
+      "qReductionMode": "N",
+      "qMode": "S",
+      "qPseudoDimPos": -1,
+      "qNoOfLeftDims": -1,
+      "qMaxStackedCells": 5000,
+      "qCalcCond": {},
+      "qTitle": {},
+      "qCalcCondition": {
+        "qCond": {},
+        "qMsg": {}
+      },
+      "qColumnOrder": [],
+      "qExpansionState": [],
+      "qDynamicScript": [],
+      "qSuppressMeasureTotals": true,
+      "qLayoutExclude": {
+        "qHyperCubeDef": {
+          "qDimensions": [],
+          "qMeasures": [],
+          "qInterColumnSortOrder": [],
+          "qInitialDataFetch": [],
+          "qReductionMode": "N",
+          "qMode": "S",
+          "qPseudoDimPos": -1,
+          "qNoOfLeftDims": -1,
+          "qMaxStackedCells": 5000,
+          "qCalcCond": {},
+          "qTitle": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qColumnOrder": [],
+          "qExpansionState": [],
+          "qDynamicScript": []
+        }
+      }
+    },
+    "script": "",
+    "filter": null,
+    "showTitles": false,
+    "title": "",
+    "subtitle": "",
+    "footnote": "",
+    "disableNavMenu": false,
+    "showDetails": true,
+    "showDetailsExpression": false,
+    "useLink": false,
+    "sheetLink": "",
+    "openUrlInNewTab": true,
+    "tooltip": {
+      "hideBasic": false,
+      "chart": {
+        "style": {
+          "size": "medium"
+        }
+      }
+    },
+    "visualization": "kpi",
+    "version": "2.0.3",
+    "showMeasureTitle": true,
+    "showSecondMeasureTitle": true,
+    "textAlign": "center",
+    "layoutBehavior": "relative",
+    "fontSize": "M",
+    "components": [
+      {
+        "key": "general",
+        "bgColor": {
+          "color": {
+            "index": -1,
+            "color": "#0f5568",
+            "alpha": 1
+          }
+        },
+        "title": {
+          "main": {
+            "fontSize": "23px"
+          }
+        }
+      },
+      {
+        "key": "textAlignment"
+      },
+      {
+        "key": "textBehavior",
+        "textBehavior": "relative"
+      },
+      {
+        "key": "useAdvancedMode",
+        "useAdvancedMode": true
+      },
+      {
+        "key": "simpleSettings"
+      },
+      {
+        "key": "firstMeasureTitle",
+        "label": {
+          "name": {
+            "color": {
+              "index": 1,
+              "color": "#ffffff",
+              "alpha": 1
+            },
+            "fontSize": {
+              "fluid": 0.53
+            }
+          }
+        },
+        "showTitle": true
+      },
+      {
+        "key": "firstMeasureValue",
+        "label": {
+          "value": {
+            "fontSize": {
+              "fluid": 0.68
+            }
+          }
+        }
+      },
+      {
+        "key": "secondMeasureTitle",
+        "label": {
+          "name": {
+            "color": {
+              "index": 1,
+              "color": "#ffffff",
+              "alpha": 1
+            },
+            "fontSize": {
+              "fluid": 0.47
+            }
+          }
+        }
+      },
+      {
+        "key": "secondMeasureValue",
+        "label": {
+          "value": {
+            "fontSize": {
+              "fluid": 0.38
+            }
+          }
+        }
+      }
+    ],
+    "masterVersion": 0.96
+  },
+  "qChildren": []
+}

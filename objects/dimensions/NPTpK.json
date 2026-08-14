@@ -1,0 +1,26 @@
+{
+  "qInfo": {
+    "qId": "NPTpK",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "MoisAnnée"
+    ],
+    "qFieldLabels": [
+      "Mois Année"
+    ],
+    "qAlias": "Mois Année",
+    "title": "Mois Année",
+    "coloring": {
+      "changeHash": "0.3072688926438192",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Mois Année",
+    "description": "",
+    "tags": []
+  }
+}

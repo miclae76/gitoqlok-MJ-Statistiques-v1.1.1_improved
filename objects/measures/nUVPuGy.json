@@ -1,0 +1,28 @@
+{
+  "qInfo": {
+    "qId": "nUVPuGy",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Jugements (Pivot)",
+    "qDef": "if(SecondaryDimensionality()=0 AND GetPossibleCount(Année)>1\r\n,num([# Jugements MY]/[# Jugements MY-1]-1, '+0.0%;-0.0%')\n,[# Jugements]+sum({1<[MoisAnnée]=P([MoisAnnée])>} 0)\n)",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Jugements '&Only(Année)",
+    "qNumFormat": {
+      "qType": "U",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qDec": "."
+    },
+    "isCustomFormatted": true,
+    "numFormatFromTemplate": true,
+    "coloring": {}
+  },
+  "qMetaDef": {
+    "title": "# Jugements (Pivot)",
+    "description": "Nombre d'affaires ayant fait l'objet d'un jugement définitif. Seules les affaires avec une date de décision définitive renseignée sont prises en compte.",
+    "tags": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "qInfo": {
+    "qId": "b43ee23c-3afa-48bf-b5d1-1f6ac0e32329",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "Durée Moy. Traitement AC excl.",
+    "qDef": "avg({<Année={\"<$(=max(Année))\"},[MoisAnnée]=,Mois=>} [Date décision définitif]-[Date de création])",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='Durée moyenne de traitement < '&max(Année)",
+    "qNumFormat": {
+      "qType": "U",
+      "qnDec": 10,
+      "qUseThou": 0
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    }
+  },
+  "qMetaDef": {
+    "title": "Durée Moy. Traitement AC excl.",
+    "description": "",
+    "tags": []
+  }
+}

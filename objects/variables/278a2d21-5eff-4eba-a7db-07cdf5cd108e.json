@@ -1,0 +1,14 @@
+{
+  "qInfo": {
+    "qId": "278a2d21-5eff-4eba-a7db-07cdf5cd108e",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vMaxDate",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "46244"
+}

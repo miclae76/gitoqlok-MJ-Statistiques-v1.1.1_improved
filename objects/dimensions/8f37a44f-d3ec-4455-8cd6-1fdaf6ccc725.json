@@ -1,0 +1,28 @@
+{
+  "qInfo": {
+    "qId": "8f37a44f-d3ec-4455-8cd6-1fdaf6ccc725",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Entite Group"
+    ],
+    "qFieldLabels": [
+      "Entité Groupe"
+    ],
+    "qLabelExpression": "='Entité Groupe'",
+    "qAlias": "Entité Groupe",
+    "title": "Entité Groupe",
+    "coloring": {
+      "colorMapRef": "WJQeFwd",
+      "changeHash": "0.8259721533499558",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Entité Groupe",
+    "description": "",
+    "tags": []
+  }
+}

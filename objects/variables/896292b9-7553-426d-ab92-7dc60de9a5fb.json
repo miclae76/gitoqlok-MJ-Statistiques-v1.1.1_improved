@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "896292b9-7553-426d-ab92-7dc60de9a5fb",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vReloadTimestamp",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "2026-08-14 14:37:23",
+  "qIsScriptCreated": true
+}

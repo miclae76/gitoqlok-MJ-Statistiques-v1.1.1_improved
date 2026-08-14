@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "FLtM",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Affaires",
+    "qDef": "count(distinct [Affaire ID])",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Affaires '&Année",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "#,##0",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "# Affaires",
+    "description": "Nombre total d’affaires du contentieux administratif.",
+    "tags": []
+  }
+}

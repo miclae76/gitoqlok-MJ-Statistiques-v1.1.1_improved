@@ -1,0 +1,642 @@
+[
+  {
+    "qName": "%DATE_FIN_EN_COURS",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$timestamp",
+      "$date"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "%Key_type_matière",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "DOSSIER",
+      "TYPE_MATIERE"
+    ]
+  },
+  {
+    "qName": "%PeriodID",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots",
+      "Fact_Affaires_by_Period"
+    ]
+  },
+  {
+    "qName": "%key_affaire",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "AFFAIRE",
+      "AFFAIRE_DELEGUE",
+      "Fact_Affaires_by_Period"
+    ]
+  },
+  {
+    "qName": "%key_dossier",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "DOSSIER",
+      "AFFAIRE",
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "%key_entite",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "ENTITE",
+      "USER"
+    ]
+  },
+  {
+    "qName": "%key_user",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "ACCESS",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "Section_Access"
+    ]
+  },
+  {
+    "qName": "Affaire ID",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Année",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots",
+      "YearColor"
+    ]
+  },
+  {
+    "qName": "Avocat de la partie adverse",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Avocat de la partie adverse normalisé",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "ColorIndex",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "MatiereColor"
+    ]
+  },
+  {
+    "qName": "Créateur de l'affaire",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Date",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$timestamp",
+      "$date"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots"
+    ]
+  },
+  {
+    "qName": "Date de création",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$timestamp",
+      "$date"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Date de l'échéance",
+    "qTags": [],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Date de suppression",
+    "qTags": [],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Date décision définitif",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$timestamp",
+      "$date"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Date décision provisoire",
+    "qTags": [
+      "$numeric",
+      "$timestamp"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "DateSort",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$timestamp",
+      "$date"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots"
+    ]
+  },
+  {
+    "qName": "Dossier acte attaque",
+    "qTags": [],
+    "qSrcTables": [
+      "DOSSIER"
+    ]
+  },
+  {
+    "qName": "Dossier acte attaque normalisé",
+    "qTags": [],
+    "qSrcTables": [
+      "DOSSIER"
+    ]
+  },
+  {
+    "qName": "Dossier creation date",
+    "qTags": [
+      "$numeric",
+      "$timestamp"
+    ],
+    "qSrcTables": [
+      "DOSSIER"
+    ]
+  },
+  {
+    "qName": "Durée traitement d'affaire",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Décision definitive d'affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Décision instance d'affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Délégué d'affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE_DELEGUE"
+    ]
+  },
+  {
+    "qName": "Editeur de l'affaire",
+    "qTags": [],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Email utilisateur",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "Entite Code AD",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "Entite Delegues",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "Entite Group",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "Entite active",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "FactType",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "Fact_Affaires_by_Period"
+    ]
+  },
+  {
+    "qName": "Groupe utilisateur",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "IAM utilisateur",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "Instant d'affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Is_null_date_decision_definitif",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "MoisAnnée",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots"
+    ]
+  },
+  {
+    "qName": "Nom Entite",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "ENTITE"
+    ]
+  },
+  {
+    "qName": "Nom utilisateur",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "Numéro de décision définitive",
+    "qTags": [],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Numéro de rôle",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Numéro de rôle affaire existant",
+    "qTags": [
+      "$numeric",
+      "$integer"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Partie intervenante (Oui/Non)",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "PeriodLevel",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "PeriodicSnapshots"
+    ]
+  },
+  {
+    "qName": "Procédures en référé",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Questions préjudicielles (Oui/Non)",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Representee avocate d'affaire",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Role etat",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Rôle utilisateur",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "Rôle utilisateur mjgvt",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qName": "SA_ENTITY",
+    "qTags": [
+      "$numeric",
+      "$integer",
+      "$key"
+    ],
+    "qSrcTables": [
+      "ENTITE",
+      "Section_Access"
+    ]
+  },
+  {
+    "qName": "Status affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Type de délégué",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE_DELEGUE"
+    ]
+  },
+  {
+    "qName": "Type de procedure d'affaire",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "AFFAIRE"
+    ]
+  },
+  {
+    "qName": "Type matière",
+    "qTags": [
+      "$text",
+      "$key"
+    ],
+    "qSrcTables": [
+      "TYPE_MATIERE",
+      "MatiereColor"
+    ]
+  },
+  {
+    "qName": "Type matière active",
+    "qTags": [
+      "$text"
+    ],
+    "qSrcTables": [
+      "TYPE_MATIERE"
+    ]
+  },
+  {
+    "qName": "Type matière activé ?",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "TYPE_MATIERE"
+    ]
+  },
+  {
+    "qName": "USERID",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "Section_Access"
+    ]
+  },
+  {
+    "qName": "Utilisateur actif",
+    "qTags": [
+      "$ascii",
+      "$text"
+    ],
+    "qSrcTables": [
+      "USER"
+    ]
+  },
+  {
+    "qIsHidden": true,
+    "qName": "_Année_Couleur",
+    "qTags": [
+      "$ascii",
+      "$text",
+      "$hidden"
+    ],
+    "qSrcTables": [
+      "YearColor"
+    ]
+  },
+  {
+    "qIsHidden": true,
+    "qName": "_Matière_Couleur",
+    "qTags": [
+      "$ascii",
+      "$text",
+      "$hidden"
+    ],
+    "qSrcTables": [
+      "MatiereColor"
+    ]
+  }
+]

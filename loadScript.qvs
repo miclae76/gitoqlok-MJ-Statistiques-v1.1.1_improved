@@ -1,0 +1,184 @@
+///$tab Binary
+//$(Must_Include=Lib://MJ_MJGV_Folder/3-Include/BinaryLoad.qvs);
+Binary  [lib://Binary/79658fb9-6244-4a1b-8258-1844fe9636cc];
+///$tab Version
+//============================================================================== 
+
+// App Name:	Dele.GO Statistiques 
+
+// Author:		Maxime Gerard, Michael Laenen
+
+// Created:		July, 2026 
+
+// Purpose:		Dashboard  Statistiques pour les affaires du contentieux administratif 
+//              Donnes du plateforme Dele.GO
+// Modified :	01 07 2026 – Création des visuels 
+
+//============================================================================== 
+//v1.0.0 - 20260807 - Michael laenen - Déploiement en UAT
+//v1.1.0 - 20260810 - Michael laenen - Correction Menu Navigation + Section Access
+//v1.1.1 - 20260810 - Michael laenen - Add vizs to Master items + some title corrections
+///$tab 00_Section_Access
+Section Access;
+
+SA_Permissions:
+LOAD
+    "ACCESS",
+    "USERID",
+    "SA_ENTITY"
+FROM [lib://MJ_MJGV_Folder/1-QVD/2-Transform/Section_Access.qvd]
+(qvd)
+where 1=1;
+
+Section Application;
+
+///$tab 05_Main
+SET ThousandSep=',';
+SET DecimalSep='.';
+SET MoneyThousandSep=',';
+SET MoneyDecimalSep='.';
+SET MoneyFormat='$#,##0.00;-$#,##0.00';
+SET TimeFormat='h:mm:ss TT';
+SET DateFormat='M/D/YYYY';
+SET TimestampFormat='M/D/YYYY h:mm:ss[.fff] TT';
+SET FirstWeekDay=6;
+SET BrokenWeeks=1;
+SET ReferenceDay=0;
+SET FirstMonthOfYear=1;
+SET CollationLocale='fr-LU';
+SET MonthNames='Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec';
+SET LongMonthNames='January;February;March;April;May;June;July;August;September;October;November;December';
+SET DayNames='Mon;Tue;Wed;Thu;Fri;Sat;Sun';
+SET LongDayNames='Monday;Tuesday;Wednesday;Thursday;Friday;Saturday;Sunday';
+SET NumericalAbbreviation='3:k;6:M;9:G;12:T;15:P;18:E;21:Z;24:Y;-3:m;-6:μ;-9:n;-12:p;-15:f;-18:a;-21:z;-24:y';
+
+SET CreateSearchIndexOnReload=1;
+
+// ---- SECTION VARIABLES ----
+SET vReloadDate     = Today();
+SET vReloadTime     = Now();
+LET vReloadTimestamp = Timestamp(Now(), 'YYYY-MM-DD hh:mm:ss');
+
+
+// ---- PATH VARIABLES ----
+SET vRoot                        = 'lib://MJ_MJGV_Folder';
+SET vQVDPath_Extract             = '$(vRoot)/1-QVD/1-Extract';
+SET vQVDPath_Transform           = '$(vRoot)/1-QVD/2-Transform';
+
+
+TRACE ===== RELOAD START: $(vReloadTimestamp) =====;
+
+
+///$tab 10_Palette_Année
+SET hideprefix='_';
+
+// 1. Récupérer l'année maximale
+TmpMaxYear:
+LOAD
+    Max(Année) as MaxYear,
+    count(DISTINCT [Année]) as CountYear
+Resident PeriodicSnapshots;
+
+LET vMaxYear = Peek('MaxYear', 0, 'TmpMaxYear');
+LET vCountYear = Peek('CountYear', 0, 'TmpMaxYear');
+
+DROP TABLE TmpMaxYear;
+
+// 2. Générer dynamiquement les couleurs des N dernières années
+Map_YearColor:
+MAPPING LOAD * INLINE [
+Offset, Color
+0, '#cfdbdf'
+1, '#a0b8c0'
+2, '#7396a2'
+3, '#467585'
+4, '#0F5568'
+];
+
+// 3. Générer les N années
+YearColor:
+LOAD
+    $(vMaxYear) - IterNo() + 1 as Année,
+    ApplyMap('Map_YearColor', (5 - $(vCountYear)) + IterNo() - 1) as _Année_Couleur
+AutoGenerate 1
+While IterNo() <= $(vCountYear);
+
+
+
+///$tab 20_Palette_Matière
+// Definition de la palette de base 24 couleurs + 24 avec éclaircissemnt 25%
+Map_Palette48:
+MAPPING LOAD * INLINE [
+ColorIndex, Color
+1,  #0F5568
+2,  #7EC8D4
+3,  #2A6F97
+4,  #C6DCEB
+5,  #2E8E7E
+6,  #F39D7A
+7,  #3F5870
+8,  #8E80B7
+9,  #1FA7A1
+10, #E9C46A
+11, #C45D8C
+12, #6D9BBF
+13, #147F8A
+14, #FFB886
+15, #1E3D59
+16, #7E5BA6
+17, #52B6B4
+18, #F4A261
+19, #4D6D86
+20, #8FD1C4
+21, #C18F3D
+22, #A3BBD9
+23, #E07A9A
+24, #5B7F9E
+25, #4B808E
+26, #9ED6DF
+27, #5F93B1
+28, #D4E5F0
+29, #62AA9E
+30, #F6B69B
+31, #6F8294
+32, #AAA0C9
+33, #57BDB8
+34, #EED38F
+35, #D386A9
+36, #92B4CF
+37, #4F9FA7
+38, #FFCAA4
+39, #566E82
+40, #9E84BC
+41, #7DC8C7
+42, #F7B988
+43, #7A92A4
+44, #ABDCD3
+45, #D0AB6E
+46, #BACCE2
+47, #E89BB3
+48, #849FB6
+];
+
+//Récupration de la liste des matières
+Tmp_Matiere:
+LOAD DISTINCT
+    [Type matière]
+Resident TYPE_MATIERE
+Order By  [Type matière];
+
+MatiereColor:
+LOAD
+    [Type matière],
+    RowNo() as ColorIndex,
+
+    ApplyMap(
+        'Map_Palette48',
+        Mod(RowNo() - 1, 24) + 1
+    ) as _Matière_Couleur
+
+Resident Tmp_Matiere;
+
+DROP TABLE Tmp_Matiere;
+///$tab 999_EXT_SCRIPT;
+exit script;

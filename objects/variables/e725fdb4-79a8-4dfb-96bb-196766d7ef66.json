@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "e725fdb4-79a8-4dfb-96bb-196766d7ef66",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vQVDPath_Extract",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "lib://MJ_MJGV_Folder/1-QVD/1-Extract",
+  "qIsScriptCreated": true
+}

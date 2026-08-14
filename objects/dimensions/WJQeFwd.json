@@ -1,0 +1,27 @@
+{
+  "qInfo": {
+    "qId": "WJQeFwd",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Nom Entite"
+    ],
+    "qFieldLabels": [
+      "Entité"
+    ],
+    "qLabelExpression": "='Entité'",
+    "qAlias": "Entité",
+    "title": "Entité",
+    "coloring": {
+      "changeHash": "0.3118366725356062",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Entité",
+    "description": "Entité administrative",
+    "tags": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "275c962a-8f79-4ef1-aeaf-81bcfefc1586",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "n.InclProcRefere",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "0",
+  "tags": []
+}

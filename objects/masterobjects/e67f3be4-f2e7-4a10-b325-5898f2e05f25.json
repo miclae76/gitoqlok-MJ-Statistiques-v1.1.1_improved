@@ -1,0 +1,101 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "e67f3be4-f2e7-4a10-b325-5898f2e05f25",
+      "qType": "masterobject"
+    },
+    "qMetaDef": {
+      "title": "Menu",
+      "description": "",
+      "tags": []
+    },
+    "showTitles": false,
+    "title": "",
+    "subtitle": "",
+    "footnote": "",
+    "disableNavMenu": true,
+    "showDetails": false,
+    "showDetailsExpression": false,
+    "layoutOptions": {
+      "drawerMode": false,
+      "showDrawerIcon": true,
+      "drawerPanelPosition": "left",
+      "orientation": "horizontal",
+      "layout": "fill",
+      "alignment": "center-center",
+      "sameItemWidth": true,
+      "separateItems": false,
+      "useDivider": true,
+      "dividerColor": {
+        "color": "#ffffff",
+        "index": 1,
+        "alpha": 1
+      },
+      "largeItems": true,
+      "showItemIcons": true
+    },
+    "visualization": "sn-nav-menu",
+    "version": "\"0.14.1\"",
+    "components": [
+      {
+        "key": "theme",
+        "content": {
+          "highlightColor": {
+            "index": -1,
+            "color": "#0f5568",
+            "alpha": 1
+          },
+          "defaultFontColor": {
+            "index": 2,
+            "color": "#99cfcd",
+            "alpha": 1
+          },
+          "highlightFontColor": {
+            "index": 1,
+            "color": "#ffffff",
+            "alpha": 1
+          },
+          "fontSize": "18px",
+          "fontStyle": {
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "normal": true
+          },
+          "borderWidth": "0px",
+          "fontFamily": "Roboto, sans-serif",
+          "defaultColor": {
+            "index": -1,
+            "color": "#0f5568",
+            "alpha": 1
+          },
+          "borderColor": {
+            "index": 1,
+            "color": "#ffffff",
+            "alpha": 1
+          },
+          "borderRadius": "5px",
+          "boxShadow": "none",
+          "hoverColor": {
+            "index": 12,
+            "color": "#e1dad5",
+            "alpha": 1
+          }
+        }
+      },
+      {
+        "key": "general",
+        "bgColor": {
+          "color": {
+            "index": -1,
+            "color": "#0f5568",
+            "alpha": 1
+          }
+        },
+        "borderWidth": "0px"
+      }
+    ],
+    "masterVersion": 0.96
+  },
+  "qChildren": []
+}

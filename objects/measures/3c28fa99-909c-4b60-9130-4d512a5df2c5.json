@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "3c28fa99-909c-4b60-9130-4d512a5df2c5",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Jugements MY-1",
+    "qDef": "{<Année={\"$(=Max(Année)-1)\"}>} [# Jugements]",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Jugements '&Only(Année)",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "#,##0",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "# Jugements MY-1",
+    "description": "Nombre de jugements dans l'année précédente de l'année filtrée.",
+    "tags": []
+  }
+}

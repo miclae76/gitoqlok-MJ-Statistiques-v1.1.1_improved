@@ -1,0 +1,663 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "mGmwq",
+      "qType": "sheet"
+    },
+    "qMetaDef": {
+      "title": "Affaires et Matières",
+      "description": "Statistiques sur les affaires du contentieux administratif"
+    },
+    "creationDate": "2026-07-01T08:36:59.050Z",
+    "rank": 0,
+    "thumbnail": {
+      "qStaticContentUrlDef": {}
+    },
+    "columns": 36,
+    "rows": 18,
+    "cells": [
+      {
+        "name": "NJeFLc",
+        "type": "barchart",
+        "col": 9,
+        "row": 2,
+        "colspan": 18,
+        "rowspan": 9,
+        "bounds": {
+          "y": 11.11111111111111,
+          "x": 25,
+          "width": 50,
+          "height": 50
+        }
+      },
+      {
+        "name": "eRGQwJk",
+        "type": "filterpane",
+        "col": 0,
+        "row": 1,
+        "colspan": 27,
+        "rowspan": 1,
+        "bounds": {
+          "y": 5.555555555555555,
+          "x": 0,
+          "width": 75,
+          "height": 5.555555555555555
+        }
+      },
+      {
+        "name": "nNCcST",
+        "type": "kpi",
+        "col": 0,
+        "row": 3,
+        "colspan": 9,
+        "rowspan": 2,
+        "bounds": {
+          "y": 16.666666666666664,
+          "x": 0,
+          "width": 25,
+          "height": 11.11111111111111
+        }
+      },
+      {
+        "name": "PPcnY",
+        "type": "action-button",
+        "col": 0,
+        "row": 2,
+        "colspan": 9,
+        "rowspan": 1,
+        "bounds": {
+          "y": 11.11111111111111,
+          "x": 0,
+          "width": 25,
+          "height": 5.555555555555555
+        }
+      },
+      {
+        "name": "YcmUuz",
+        "type": "kpi",
+        "col": 0,
+        "row": 7,
+        "colspan": 9,
+        "rowspan": 2,
+        "bounds": {
+          "y": 38.88888888888889,
+          "x": 0,
+          "width": 25,
+          "height": 11.11111111111111
+        }
+      },
+      {
+        "name": "nDdub",
+        "type": "kpi",
+        "col": 0,
+        "row": 5,
+        "colspan": 9,
+        "rowspan": 2,
+        "bounds": {
+          "y": 27.77777777777778,
+          "x": 0,
+          "width": 25,
+          "height": 11.11111111111111
+        }
+      },
+      {
+        "name": "FenRy",
+        "type": "kpi",
+        "col": 0,
+        "row": 9,
+        "colspan": 9,
+        "rowspan": 2,
+        "bounds": {
+          "y": 50,
+          "x": 0,
+          "width": 25,
+          "height": 11.11111111111111
+        }
+      },
+      {
+        "name": "CTZbVfy",
+        "type": "piechart",
+        "col": 27,
+        "row": 2,
+        "colspan": 9,
+        "rowspan": 9,
+        "bounds": {
+          "y": 11.11111111111111,
+          "x": 75,
+          "width": 25,
+          "height": 50
+        }
+      },
+      {
+        "name": "JmnYAF",
+        "type": "sn-text",
+        "col": 31,
+        "row": 1,
+        "colspan": 5,
+        "rowspan": 1,
+        "bounds": {
+          "y": 5.555555555555555,
+          "x": 86.11111111111111,
+          "width": 13.88888888888889,
+          "height": 5.555555555555555
+        }
+      },
+      {
+        "name": "aKCFE",
+        "type": "sn-nav-menu",
+        "col": 0,
+        "row": 0,
+        "colspan": 36,
+        "rowspan": 1,
+        "bounds": {
+          "y": 0,
+          "x": 0,
+          "width": 100,
+          "height": 5.555555555555555
+        }
+      },
+      {
+        "name": "NCawN",
+        "type": "sn-pivot-table",
+        "col": 0,
+        "row": 11,
+        "colspan": 36,
+        "rowspan": 7,
+        "bounds": {
+          "y": 61.111111111111114,
+          "x": 0,
+          "width": 100,
+          "height": 38.88888888888889
+        }
+      },
+      {
+        "name": "HyjFE",
+        "type": "qlik-on-demand-reporting",
+        "col": 27,
+        "row": 1,
+        "colspan": 4,
+        "rowspan": 1,
+        "bounds": {
+          "y": 5.555555555555555,
+          "x": 75,
+          "width": 11.11111111111111,
+          "height": 5.555555555555555
+        }
+      }
+    ],
+    "customRowBase": 12,
+    "gridResolution": "large",
+    "layoutOptions": {
+      "mobileLayout": "LIST"
+    },
+    "qChildListDef": {
+      "qData": {
+        "title": "/title"
+      }
+    },
+    "gridMode": "edit"
+  },
+  "qChildren": [
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "NJeFLc",
+          "qType": "barchart"
+        },
+        "qExtendsId": "bdbbd9ac-50ad-41a0-9da2-430e5f7e1416",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "eRGQwJk",
+          "qType": "filterpane"
+        },
+        "qExtendsId": "c0d668a3-9342-44d8-b784-1e5d6a093457",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "PPcnY",
+          "qType": "action-button"
+        },
+        "qMetaDef": {},
+        "runtimeExpressionEvaluation": false,
+        "actions": [
+          {
+            "actionLabel": "",
+            "actionType": "selectValues",
+            "bookmark": "",
+            "field": "Procédures en référé",
+            "variable": "",
+            "showSystemVariables": false,
+            "softLock": false,
+            "value": {
+              "qStringExpression": {
+                "qExpr": "=if([Procédures en référé]<>'Oui','Oui',null())"
+              }
+            },
+            "partial": false,
+            "reloadVariables": [],
+            "automationId": "",
+            "automationPostData": false,
+            "automationTriggered": false,
+            "automationShowNotification": false,
+            "automationNotificationDuration": 4,
+            "automationOpenLinkSameWindow": false,
+            "inputParameters": [],
+            "cyclicDimensionId": "",
+            "indexStepper": 1,
+            "groupFieldIndex": 0,
+            "cId": "NJxHt"
+          }
+        ],
+        "navigation": {
+          "action": "none",
+          "appId": "",
+          "sheet": "",
+          "chartId": "",
+          "story": "",
+          "websiteUrl": "",
+          "sameWindow": false,
+          "odagLink": ""
+        },
+        "useEnabledCondition": false,
+        "enabledCondition": 1,
+        "showTitles": false,
+        "title": "",
+        "subtitle": "",
+        "footnote": "",
+        "disableNavMenu": true,
+        "showDetails": false,
+        "showDetailsExpression": false,
+        "style": {
+          "label": {
+            "qStringExpression": {
+              "qExpr": "=if([Procédures en référé]='Oui', 'Afficher toutes les affaires', 'Afficher uniquement les affaires en référé')"
+            }
+          },
+          "showLabel": true,
+          "icon": {
+            "useIcon": true,
+            "iconType": {
+              "qStringExpression": {
+                "qExpr": "if([Procédures en référé]='Oui', 'clear-filter', 'filter')"
+              }
+            },
+            "position": "left"
+          },
+          "font": {
+            "fontFamily": "Source Sans Pro",
+            "useColorExpression": true,
+            "color": {
+              "index": -1,
+              "color": "#ffffff"
+            },
+            "colorExpression": {
+              "qStringExpression": {
+                "qExpr": "if([Procédures en référé]='Oui', '#FFFFFF', '#374151')"
+              }
+            },
+            "size": 0.7,
+            "sizeFixed": "14",
+            "sizeBehavior": "fixed",
+            "style": {
+              "bold": true,
+              "italic": false,
+              "underline": false
+            },
+            "align": "center"
+          },
+          "background": {
+            "useColorExpression": true,
+            "color": {
+              "index": -1,
+              "color": "none"
+            },
+            "colorExpression": {
+              "qStringExpression": {
+                "qExpr": "if([Procédures en référé]='Oui', '#10B759', LightGray())"
+              }
+            },
+            "mode": "none",
+            "useImage": false,
+            "url": {
+              "qStaticContentUrlDef": {}
+            },
+            "size": "auto",
+            "position": "centerCenter"
+          },
+          "border": {
+            "useColorExpression": false,
+            "color": {
+              "index": -1,
+              "color": "none"
+            },
+            "colorExpression": "",
+            "useBorder": true,
+            "radius": 1,
+            "width": 0
+          }
+        },
+        "components": [
+          {
+            "key": "general"
+          }
+        ],
+        "visualization": "action-button",
+        "version": "2.0.3"
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "nNCcST",
+          "qType": "kpi"
+        },
+        "qExtendsId": "f2aebf42-afe0-4572-9f08-3898919d4701",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "YcmUuz",
+          "qType": "kpi"
+        },
+        "qExtendsId": "b53df7b2-bc1f-4523-8664-6aec76b4a515",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "nDdub",
+          "qType": "kpi"
+        },
+        "qExtendsId": "2dde5a3f-e4ac-4f12-b95c-9b25dcda9ed7",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "FenRy",
+          "qType": "kpi"
+        },
+        "qExtendsId": "601d4834-690c-46eb-a847-db775aa0f445",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "CTZbVfy",
+          "qType": "piechart"
+        },
+        "qExtendsId": "554e5c97-d854-4818-b834-1f6d03f98b03",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "JmnYAF",
+          "qType": "sn-text"
+        },
+        "qMetaDef": {},
+        "qHyperCubeDef": {
+          "qDimensions": [],
+          "qMeasures": [
+            {
+              "qDef": {
+                "qTags": [],
+                "qGrouping": "N",
+                "qDef": "='Situation au '&date(reloadtime(), 'D/MM/YYYY hh:mm')",
+                "qNumFormat": {
+                  "qType": "U",
+                  "qnDec": 10,
+                  "qUseThou": 0
+                },
+                "qAggrFunc": "None",
+                "qAccumulate": 0,
+                "qActiveExpression": 0,
+                "qExpressions": [],
+                "autoSort": true,
+                "cId": "ZaYjxVz",
+                "numFormatFromTemplate": true
+              },
+              "qSortBy": {
+                "qSortByNumeric": -1,
+                "qSortByLoadOrder": 1,
+                "qExpression": {}
+              },
+              "qAttributeExpressions": [],
+              "qAttributeDimensions": [],
+              "qCalcCond": {},
+              "qCalcCondition": {
+                "qCond": {},
+                "qMsg": {}
+              },
+              "qTrendLines": [],
+              "qMiniChartDef": {
+                "qSortBy": {
+                  "qExpression": {}
+                },
+                "qOtherTotalSpec": {
+                  "qOtherMode": "OTHER_OFF",
+                  "qOtherCounted": {},
+                  "qOtherLimit": {},
+                  "qOtherLimitMode": "OTHER_GT_LIMIT",
+                  "qForceBadValueKeeping": true,
+                  "qApplyEvenWhenPossiblyWrongResult": true,
+                  "qOtherSortMode": "OTHER_SORT_DESCENDING",
+                  "qTotalMode": "TOTAL_OFF",
+                  "qReferencedExpression": {}
+                },
+                "qMaxNumberPoints": -1,
+                "qAttributeExpressions": []
+              }
+            }
+          ],
+          "qInterColumnSortOrder": [
+            0
+          ],
+          "qSuppressMissing": true,
+          "qInitialDataFetch": [
+            {
+              "qLeft": 0,
+              "qTop": 0,
+              "qWidth": 500,
+              "qHeight": 10
+            }
+          ],
+          "qReductionMode": "N",
+          "qMode": "S",
+          "qPseudoDimPos": -1,
+          "qNoOfLeftDims": -1,
+          "qMaxStackedCells": 5000,
+          "qCalcCond": {},
+          "qTitle": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qColumnOrder": [],
+          "qExpansionState": [],
+          "qDynamicScript": [],
+          "qLayoutExclude": {
+            "qHyperCubeDef": {
+              "qDimensions": [],
+              "qMeasures": [],
+              "qInterColumnSortOrder": [],
+              "qInitialDataFetch": [],
+              "qReductionMode": "N",
+              "qMode": "S",
+              "qPseudoDimPos": -1,
+              "qNoOfLeftDims": -1,
+              "qMaxStackedCells": 5000,
+              "qCalcCond": {},
+              "qTitle": {},
+              "qCalcCondition": {
+                "qCond": {},
+                "qMsg": {}
+              },
+              "qColumnOrder": [],
+              "qExpansionState": [],
+              "qDynamicScript": []
+            }
+          }
+        },
+        "script": "",
+        "filter": null,
+        "showTitles": false,
+        "title": "",
+        "subtitle": "",
+        "footnote": "",
+        "disableNavMenu": true,
+        "showDetails": true,
+        "showDetailsExpression": false,
+        "components": [
+          {
+            "key": "general",
+            "bgColor": {
+              "color": {
+                "index": 0,
+                "color": "none",
+                "alpha": 1
+              }
+            },
+            "borderWidth": "0px"
+          }
+        ],
+        "visualization": "sn-text",
+        "version": "1.6.2",
+        "text": "{\"root\":{\"children\":[{\"children\":[{\"expressionId\":\"ZaYjxVz\",\"formatStyle\":{\"fontWeight\":\"bold\",\"fontStyle\":\"\",\"textDecoration\":\"\",\"color\":\"\",\"fontSize\":\"\",\"fontFamily\":\"\"},\"type\":\"qlik.expression.node\",\"version\":1},{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"\",\"text\":\" \",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"right\",\"indent\":0,\"type\":\"paragraph\",\"version\":1,\"textFormat\":0,\"textStyle\":\"\"}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+        "fontsUsed": [],
+        "images": [],
+        "extensionMeta": {
+          "translationKey": "Object.Text",
+          "icon": "text-object",
+          "iconChar": "puzzle",
+          "isLibraryItem": true,
+          "visible": true,
+          "name": "Text",
+          "description": "Display text, links, and measures. Add tables with rows and columns. Format and color the text. Add background image and color.",
+          "descriptionKey": "Template.preview.description.Text",
+          "template": "sn-text",
+          "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
+          "isThirdParty": true,
+          "section": "Dashboard objects",
+          "version": "1.6.1",
+          "author": "QlikTech International AB",
+          "type": "visualization",
+          "supernova": true,
+          "bundle": {
+            "id": "qlik-dashboard-bundle",
+            "name": "Qlik Dashboard bundle",
+            "description": "This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under \"Charts\".\n\nFor limitations and support conditions, see the documentation."
+          },
+          "installer": "QlikExtensionBundler"
+        }
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "aKCFE",
+          "qType": "sn-nav-menu"
+        },
+        "qExtendsId": "e67f3be4-f2e7-4a10-b325-5898f2e05f25",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "NCawN",
+          "qType": "sn-pivot-table"
+        },
+        "qExtendsId": "0c37d28a-1fd4-49e0-b55e-3bf57e08c3f1",
+        "qMetaDef": {}
+      },
+      "qChildren": []
+    },
+    {
+      "qProperty": {
+        "qInfo": {
+          "qId": "HyjFE",
+          "qType": "qlik-on-demand-reporting"
+        },
+        "qMetaDef": {},
+        "showTitles": false,
+        "title": "",
+        "subtitle": "",
+        "footnote": "",
+        "disableNavMenu": true,
+        "showDetails": true,
+        "showDetailsExpression": false,
+        "npsod": {
+          "conn": {
+            "label": "🗎 Rapport d'affaires",
+            "server": "https://ctie-nprinting-ondemand-test.intranet.etat.lu",
+            "app": "8ed1f25c-5b6f-4e5e-a764-414f6accdac7",
+            "id": "5c043051-b9b2-45e6-bd8c-3b9b8ec51f73",
+            "report": "9a7e22bb-14af-411b-87a3-177109e405d6",
+            "exportFormat": "PDF",
+            "qApp": "be06fe9f-f684-41a8-9bd0-9e119e4f4b2f"
+          }
+        },
+        "useConnectionFilter": false,
+        "visualization": "qlik-on-demand-reporting",
+        "version": "2.22.0",
+        "extensionMeta": {
+          "translationKey": "",
+          "icon": "print",
+          "iconChar": "puzzle",
+          "isLibraryItem": true,
+          "visible": true,
+          "name": "On-demand reporting",
+          "description": "Reporting on demand control for Qlik Sense.\nVersion: 2.22.0",
+          "template": "qlik-on-demand-reporting",
+          "iconPath": "M14.5,9 L13,9 L13,3.3 C13,3.1 12.9,3 12.7,3 L8,3 L8,1.5 C8,0.7 7.3,0 6.5,0 C5.7,0 5,0.7 5,1.5 L5,3 L0.3,3 C0.1,3 0,3.1 0,3.3 L0,9 L1.5,9 C2.3,9 3,9.7 3,10.5 C3,11.3 2.3,12 1.5,12 L0,12 L0,15.7 C0,15.9 0.1,16 0.3,16 L5,16 L5,14.5 C5,13.7 5.7,13 6.5,13 C7.3,13 8,13.7 8,14.5 L8,16 L12.7,16 C12.9,16 13,15.9 13,15.7 L13,12 L14.5,12 C15.3,12 16,11.3 16,10.5 C16,9.7 15.3,9 14.5,9 Z",
+          "isThirdParty": true,
+          "section": "Dashboard objects",
+          "type": "visualization",
+          "version": "2.22.0",
+          "preview": "./images/preview.png",
+          "keywords": "qlik-sense, visualization",
+          "author": "Bohua Li",
+          "homepage": "https://github.com/bohua/nprinting-sense-on-demand",
+          "license": "MIT",
+          "repository": "https://github.com/qlik-oss/nprinting-sense-on-demand/tree/qlik-on-demand-reporting",
+          "dependencies": {
+            "qlik-sense": ">=5.5.x"
+          },
+          "bundle": {
+            "id": "qlik-dashboard-bundle",
+            "name": "Qlik Dashboard bundle",
+            "description": "This is a set of supported objects that will facilitate dashboard creation in Qlik Sense. These can be used in addition to the objects found under \"Charts\".\n\nFor limitations and support conditions, see the documentation."
+          },
+          "installer": "QlikExtensionBundler",
+          "previewIconURL": "https://ctie-qliksense-test.intranet.etat.lu/extensions/qlik-on-demand-reporting/./images/preview.png"
+        },
+        "connectionIdMatch": false
+      },
+      "qChildren": []
+    }
+  ]
+}

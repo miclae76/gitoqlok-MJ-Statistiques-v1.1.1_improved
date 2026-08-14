@@ -1,0 +1,13 @@
+///$tab 00_Section_Access
+Section Access;
+
+SA_Permissions:
+LOAD
+    "ACCESS",
+    "USERID",
+    "SA_ENTITY"
+FROM [lib://MJ_MJGV_Folder/1-QVD/2-Transform/Section_Access.qvd]
+(qvd)
+where 1=1;
+
+Section Application;

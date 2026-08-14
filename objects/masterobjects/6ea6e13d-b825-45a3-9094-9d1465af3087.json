@@ -1,0 +1,334 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "6ea6e13d-b825-45a3-9094-9d1465af3087",
+      "qType": "masterobject"
+    },
+    "qMetaDef": {
+      "title": "Légende - Année",
+      "description": "",
+      "tags": []
+    },
+    "columns": null,
+    "filter": null,
+    "qHyperCubeDef": {
+      "qDimensions": [
+        {
+          "qLibraryId": "HzGrCr",
+          "qDef": {
+            "qGrouping": "N",
+            "qFieldDefs": [],
+            "qFieldLabels": [],
+            "qSortCriterias": [
+              {
+                "qSortByNumeric": 1,
+                "qSortByAscii": 1,
+                "qSortByLoadOrder": 1,
+                "qExpression": {}
+              }
+            ],
+            "qNumberPresentations": [],
+            "qActiveField": 0,
+            "autoSort": true,
+            "cId": "108090e040m03",
+            "othersLabel": "Others",
+            "headerColor": {
+              "background": "",
+              "foreground": ""
+            },
+            "textAlign": {
+              "auto": true,
+              "align": "left"
+            },
+            "columnWidth": {
+              "type": "pixels",
+              "pixels": 60,
+              "percentage": "20"
+            },
+            "representation": {
+              "type": "text",
+              "urlPosition": "dimension",
+              "urlLabel": "",
+              "linkUrl": "",
+              "imageSetting": "label",
+              "imageLabel": "",
+              "imageUrl": "",
+              "imageSize": "fitHeight",
+              "imagePosition": "topCenter",
+              "imageBox": {
+                "width": 24
+              }
+            }
+          },
+          "qNullSuppression": true,
+          "qOtherTotalSpec": {
+            "qOtherMode": "OTHER_OFF",
+            "qOtherCounted": {
+              "qv": "10"
+            },
+            "qOtherLimit": {
+              "qv": "0"
+            },
+            "qOtherLimitMode": "OTHER_GE_LIMIT",
+            "qForceBadValueKeeping": true,
+            "qApplyEvenWhenPossiblyWrongResult": true,
+            "qOtherSortMode": "OTHER_SORT_DESCENDING",
+            "qTotalMode": "TOTAL_OFF",
+            "qReferencedExpression": {}
+          },
+          "qOtherLabel": {
+            "qv": "Others"
+          },
+          "qTotalLabel": {},
+          "qCalcCond": {},
+          "qAttributeExpressions": [],
+          "qAttributeDimensions": [],
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "title": "Année",
+          "othersLabel": "Others"
+        },
+        {
+          "qLibraryId": "HzGrCr",
+          "qDef": {
+            "qGrouping": "N",
+            "qFieldDefs": [],
+            "qFieldLabels": [],
+            "qSortCriterias": [
+              {
+                "qSortByNumeric": 1,
+                "qSortByAscii": 1,
+                "qSortByLoadOrder": 1,
+                "qExpression": {}
+              }
+            ],
+            "qNumberPresentations": [],
+            "qActiveField": 0,
+            "autoSort": true,
+            "cId": "10f000d040t0l",
+            "othersLabel": "Others",
+            "headerColor": {
+              "background": "",
+              "foreground": {
+                "qStringExpression": {}
+              }
+            },
+            "textAlign": {
+              "auto": true,
+              "align": "left"
+            },
+            "columnWidth": {
+              "type": "pixels",
+              "pixels": 20,
+              "percentage": "20"
+            },
+            "representation": {
+              "type": "text",
+              "urlPosition": "dimension",
+              "urlLabel": "",
+              "linkUrl": "",
+              "imageSetting": "label",
+              "imageLabel": "",
+              "imageUrl": "",
+              "imageSize": "fitHeight",
+              "imagePosition": "topCenter",
+              "imageBox": {
+                "width": 24
+              }
+            }
+          },
+          "qOtherTotalSpec": {
+            "qOtherMode": "OTHER_OFF",
+            "qOtherCounted": {
+              "qv": "10"
+            },
+            "qOtherLimit": {
+              "qv": "0"
+            },
+            "qOtherLimitMode": "OTHER_GE_LIMIT",
+            "qForceBadValueKeeping": true,
+            "qApplyEvenWhenPossiblyWrongResult": true,
+            "qOtherSortMode": "OTHER_SORT_DESCENDING",
+            "qTotalMode": "TOTAL_OFF",
+            "qReferencedExpression": {}
+          },
+          "qOtherLabel": {
+            "qv": "Others"
+          },
+          "qTotalLabel": {},
+          "qCalcCond": {},
+          "qAttributeExpressions": [
+            {
+              "qExpression": "_Année_Couleur",
+              "qAttribute": true,
+              "id": "cellBackgroundColor"
+            },
+            {
+              "qExpression": "_Année_Couleur",
+              "qAttribute": true,
+              "id": "cellForegroundColor"
+            }
+          ],
+          "qAttributeDimensions": [],
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "title": "Année",
+          "othersLabel": "Others"
+        }
+      ],
+      "qMeasures": [],
+      "qInterColumnSortOrder": [
+        0,
+        1
+      ],
+      "qInitialDataFetch": [
+        {
+          "qLeft": 0,
+          "qTop": 0,
+          "qWidth": 50,
+          "qHeight": 100
+        }
+      ],
+      "qReductionMode": "N",
+      "qMode": "S",
+      "qPseudoDimPos": -1,
+      "qNoOfLeftDims": -1,
+      "qMaxStackedCells": 5000,
+      "qCalcCond": {},
+      "qTitle": {},
+      "qCalcCondition": {
+        "qCond": {},
+        "qMsg": {}
+      },
+      "qColumnOrder": [
+        1,
+        0
+      ],
+      "qExpansionState": [],
+      "qDynamicScript": [],
+      "columnWidths": [
+        {
+          "type": "pixels",
+          "pixels": 60,
+          "percentage": "20"
+        },
+        {
+          "type": "pixels",
+          "pixels": 20,
+          "percentage": "20"
+        }
+      ],
+      "qLayoutExclude": {
+        "qHyperCubeDef": {
+          "qDimensions": [],
+          "qMeasures": [],
+          "qInterColumnSortOrder": [],
+          "qInitialDataFetch": [],
+          "qReductionMode": "N",
+          "qMode": "S",
+          "qPseudoDimPos": -1,
+          "qNoOfLeftDims": -1,
+          "qMaxStackedCells": 5000,
+          "qCalcCond": {},
+          "qTitle": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qColumnOrder": [],
+          "qExpansionState": [],
+          "qDynamicScript": []
+        },
+        "allColumnOrder": {
+          "10f000d040t0l": 0,
+          "108090e040m03": 1
+        }
+      }
+    },
+    "showTitles": true,
+    "title": "Année",
+    "subtitle": "",
+    "footnote": "",
+    "disableNavMenu": true,
+    "showDetails": false,
+    "showDetailsExpression": false,
+    "components": [
+      {
+        "key": "general",
+        "borderWidth": "5px",
+        "borderRadius": "5px",
+        "borderColor": {
+          "index": 1,
+          "color": "#ffffff",
+          "alpha": 1
+        }
+      },
+      {
+        "key": "theme",
+        "grid": {
+          "border": {
+            "index": 1,
+            "color": "#ffffff",
+            "alpha": 1
+          },
+          "divider": {
+            "index": 1,
+            "color": "#ffffff",
+            "alpha": 1
+          }
+        }
+      }
+    ],
+    "totals": {
+      "show": true,
+      "position": "noTotals",
+      "label": "Totals"
+    },
+    "usePagination": false,
+    "accessibleHeader": false,
+    "multiline": {
+      "wrapTextInHeaders": true,
+      "wrapTextInCells": true
+    },
+    "hideHeader": true,
+    "nullValueRepresentation": {
+      "text": "-"
+    },
+    "enableChartExploration": false,
+    "chartExploration": {
+      "menuVisibility": "auto"
+    },
+    "visualization": "sn-table",
+    "version": "\"6.19.0\"",
+    "qLayoutExclude": {
+      "disabled": {
+        "qExtendsId": ""
+      },
+      "quarantine": {
+        "straightTableColumnWidths": {
+          "qHyperCubeDef.columnWidths": [
+            {
+              "type": "pixels",
+              "pixels": 60,
+              "percentage": "20"
+            },
+            {
+              "type": "pixels",
+              "pixels": 20,
+              "percentage": "20"
+            }
+          ]
+        },
+        "tableRepresentation": {
+          "dimensions": {}
+        }
+      }
+    },
+    "masterVersion": 0.96
+  },
+  "qChildren": []
+}

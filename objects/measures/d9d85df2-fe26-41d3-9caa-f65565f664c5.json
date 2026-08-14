@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "d9d85df2-fe26-41d3-9caa-f65565f664c5",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Affaires evol",
+    "qDef": "([# Affaires MY]-[# Affaires MY-1])\r\n/\n[# Affaires MY-1]",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Affaires '&max(Année)&' vs '&(max(Année)-1)",
+    "qNumFormat": {
+      "qType": "R",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "+#,##0.0%;-#,##0.0%;",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "# Affaires evol",
+    "description": "Taux d'évolution du nombre d'affaires entre l'année courante (ou sélectionnée) et l'année précédente.",
+    "tags": []
+  }
+}

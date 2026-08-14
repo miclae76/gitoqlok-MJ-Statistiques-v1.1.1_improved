@@ -1,0 +1,28 @@
+{
+  "qInfo": {
+    "qId": "VEqqMQ",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "H",
+    "qFieldDefs": [
+      "Année",
+      "MoisAnnée"
+    ],
+    "qFieldLabels": [
+      "Année",
+      "Mois Année"
+    ],
+    "qAlias": "Année Mois Drill Down",
+    "title": "Année Mois Drill Down",
+    "coloring": {
+      "changeHash": "0.7052068385064839",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Année Mois Drill Down",
+    "description": "",
+    "tags": []
+  }
+}

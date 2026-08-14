@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "393284ca-5175-4535-ace7-78479cfbeef9",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "CreateSearchIndexOnReload",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "1",
+  "qIsScriptCreated": true
+}

@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "0aa6f63f-940e-4dd2-85e7-1f99ab525ee5",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vCountYear",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "3",
+  "qIsScriptCreated": true
+}

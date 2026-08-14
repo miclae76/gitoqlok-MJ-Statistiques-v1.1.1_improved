@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "cfb32e81-3c0e-4ea9-965e-024f9a57b97c",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vReloadDate",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "Today()",
+  "qIsScriptCreated": true
+}

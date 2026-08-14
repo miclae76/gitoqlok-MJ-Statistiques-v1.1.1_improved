@@ -1,0 +1,31 @@
+{
+  "qInfo": {
+    "qId": "c2dcc7f0-deba-40dd-97ce-038f2d086008",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Affaires MY",
+    "qDef": " {<Année={$(=max([Année]))}>} [# Affaires]",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Affaires '&max(Année)",
+    "qNumFormat": {
+      "qType": "U",
+      "qnDec": 10,
+      "qUseThou": 0
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    }
+  },
+  "qMetaDef": {
+    "title": "# Affaires MY",
+    "description": "",
+    "tags": []
+  }
+}

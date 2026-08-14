@@ -1,0 +1,26 @@
+{
+  "qInfo": {
+    "qId": "HzGrCr",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Année"
+    ],
+    "qFieldLabels": [
+      "Année"
+    ],
+    "qAlias": "Année",
+    "title": "Année",
+    "coloring": {
+      "changeHash": "0.34914051616247477",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Année",
+    "description": "",
+    "tags": []
+  }
+}

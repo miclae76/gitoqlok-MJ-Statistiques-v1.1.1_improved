@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "70cc2d0f-9188-44b9-853f-534884c711d1",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "# Jugements",
+    "qDef": "{<[Date décision définitif]={\"*\"}>} count(distinct [Affaire ID])",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='# Jugements '&Only(Année)",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "#,##0",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "# Jugements",
+    "description": "Nombre d'affaires ayant fait l'objet d'un jugement définitif. Seules les affaires avec une date de décision définitive renseignée sont prises en compte.",
+    "tags": []
+  }
+}

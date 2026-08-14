@@ -1,0 +1,26 @@
+{
+  "qInfo": {
+    "qId": "uUkaXz",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Délégué d'affaire"
+    ],
+    "qFieldLabels": [
+      "Délégué d'affaire"
+    ],
+    "qAlias": "Délégué d'affaire",
+    "title": "Délégué d'affaire",
+    "coloring": {
+      "changeHash": "0.5797303178752317",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Délégué d'affaire",
+    "description": "",
+    "tags": []
+  }
+}

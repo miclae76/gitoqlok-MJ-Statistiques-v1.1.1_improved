@@ -1,0 +1,15 @@
+{
+  "qInfo": {
+    "qId": "732756b5-88d3-4215-b395-767a6e41102a",
+    "qType": "variable"
+  },
+  "qMetaDef": {},
+  "qName": "vMaxYear",
+  "qNumberPresentation": {
+    "qType": "U",
+    "qnDec": 10,
+    "qUseThou": 0
+  },
+  "qDefinition": "2026",
+  "qIsScriptCreated": true
+}

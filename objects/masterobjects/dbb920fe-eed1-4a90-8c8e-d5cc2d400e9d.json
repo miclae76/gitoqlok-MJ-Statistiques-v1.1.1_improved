@@ -1,0 +1,427 @@
+{
+  "qProperty": {
+    "qInfo": {
+      "qId": "dbb920fe-eed1-4a90-8c8e-d5cc2d400e9d",
+      "qType": "masterobject"
+    },
+    "qMetaDef": {
+      "title": "Légende - Type matière",
+      "description": "",
+      "tags": []
+    },
+    "qHyperCubeDef": {
+      "qDimensions": [
+        {
+          "qLibraryId": "pGxqjN",
+          "qDef": {
+            "qGrouping": "N",
+            "qFieldDefs": [],
+            "qFieldLabels": [],
+            "qSortCriterias": [
+              {
+                "qSortByNumeric": 1,
+                "qSortByAscii": 1,
+                "qSortByLoadOrder": 1,
+                "qExpression": {}
+              }
+            ],
+            "qNumberPresentations": [],
+            "qActiveField": 0,
+            "autoSort": true,
+            "cId": "1030c0c01000n",
+            "othersLabel": "Others",
+            "continuous": {
+              "period": "auto"
+            },
+            "headerColor": {
+              "background": "",
+              "foreground": ""
+            },
+            "textAlign": {
+              "auto": true,
+              "align": "left"
+            },
+            "columnWidth": {
+              "type": "pixels",
+              "pixels": 180,
+              "percentage": "20"
+            },
+            "representation": {
+              "type": "text",
+              "urlPosition": "dimension",
+              "urlLabel": "",
+              "linkUrl": "",
+              "imageSetting": "label",
+              "imageLabel": "",
+              "imageUrl": "",
+              "imageSize": "fitHeight",
+              "imagePosition": "topCenter",
+              "imageBox": {
+                "width": 24
+              }
+            }
+          },
+          "qNullSuppression": true,
+          "qOtherTotalSpec": {
+            "qOtherMode": "OTHER_OFF",
+            "qOtherCounted": {
+              "qv": "10"
+            },
+            "qOtherLimit": {
+              "qv": "0"
+            },
+            "qOtherLimitMode": "OTHER_GE_LIMIT",
+            "qForceBadValueKeeping": true,
+            "qApplyEvenWhenPossiblyWrongResult": true,
+            "qOtherSortMode": "OTHER_SORT_DESCENDING",
+            "qTotalMode": "TOTAL_OFF",
+            "qReferencedExpression": {}
+          },
+          "qOtherLabel": {
+            "qv": "Others"
+          },
+          "qTotalLabel": {},
+          "qCalcCond": {},
+          "qAttributeExpressions": [],
+          "qAttributeDimensions": [],
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "title": "Type matière",
+          "othersLabel": "Others"
+        },
+        {
+          "qLibraryId": "pGxqjN",
+          "qDef": {
+            "qGrouping": "N",
+            "qFieldDefs": [],
+            "qFieldLabels": [],
+            "qSortCriterias": [
+              {
+                "qSortByNumeric": 1,
+                "qSortByAscii": 1,
+                "qSortByLoadOrder": 1,
+                "qExpression": {}
+              }
+            ],
+            "qNumberPresentations": [],
+            "qActiveField": 0,
+            "othersLabel": "Others",
+            "autoSort": true,
+            "headerColor": {
+              "background": "",
+              "foreground": ""
+            },
+            "textAlign": {
+              "auto": true,
+              "align": "left"
+            },
+            "columnWidth": {
+              "type": "pixels",
+              "pixels": 20,
+              "percentage": "20"
+            },
+            "representation": {
+              "type": "text",
+              "urlPosition": "dimension",
+              "urlLabel": "",
+              "linkUrl": "",
+              "imageSetting": "label",
+              "imageLabel": "",
+              "imageUrl": "",
+              "imageSize": "fitHeight",
+              "imagePosition": "topCenter",
+              "imageBox": {
+                "width": 24
+              }
+            },
+            "cId": "106000a0n0901"
+          },
+          "qOtherTotalSpec": {
+            "qOtherMode": "OTHER_OFF",
+            "qOtherCounted": {
+              "qv": "10"
+            },
+            "qOtherLimit": {
+              "qv": "0"
+            },
+            "qOtherLimitMode": "OTHER_GE_LIMIT",
+            "qForceBadValueKeeping": true,
+            "qApplyEvenWhenPossiblyWrongResult": true,
+            "qOtherSortMode": "OTHER_SORT_DESCENDING",
+            "qTotalMode": "TOTAL_OFF",
+            "qReferencedExpression": {}
+          },
+          "qOtherLabel": {
+            "qv": "Others"
+          },
+          "qTotalLabel": {},
+          "qCalcCond": {},
+          "qAttributeExpressions": [
+            {
+              "qExpression": "_Matière_Couleur",
+              "qAttribute": true,
+              "id": "cellBackgroundColor"
+            },
+            {
+              "qExpression": "_Matière_Couleur",
+              "qAttribute": true,
+              "id": "cellForegroundColor"
+            }
+          ],
+          "qAttributeDimensions": [],
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          }
+        }
+      ],
+      "qMeasures": [],
+      "qInterColumnSortOrder": [
+        0,
+        1
+      ],
+      "qInitialDataFetch": [
+        {
+          "qLeft": 0,
+          "qTop": 0,
+          "qWidth": 50,
+          "qHeight": 100
+        }
+      ],
+      "qReductionMode": "N",
+      "qMode": "S",
+      "qPseudoDimPos": -1,
+      "qNoOfLeftDims": -1,
+      "qMaxStackedCells": 5000,
+      "qCalcCond": {},
+      "qTitle": {},
+      "qCalcCondition": {
+        "qCond": {},
+        "qMsg": {}
+      },
+      "qColumnOrder": [
+        1,
+        0
+      ],
+      "qExpansionState": [],
+      "qDynamicScript": [],
+      "columnWidths": [
+        {
+          "type": "auto",
+          "pixels": "200",
+          "percentage": "20"
+        },
+        {
+          "type": "auto",
+          "pixels": "200",
+          "percentage": "20"
+        }
+      ],
+      "columnOrder": [],
+      "qLayoutExclude": {
+        "qHyperCubeDef": {
+          "qDimensions": [],
+          "qMeasures": [],
+          "qInterColumnSortOrder": [],
+          "qInitialDataFetch": [],
+          "qReductionMode": "N",
+          "qMode": "S",
+          "qPseudoDimPos": -1,
+          "qNoOfLeftDims": -1,
+          "qMaxStackedCells": 5000,
+          "qCalcCond": {},
+          "qTitle": {},
+          "qCalcCondition": {
+            "qCond": {},
+            "qMsg": {}
+          },
+          "qColumnOrder": [],
+          "qExpansionState": [],
+          "qDynamicScript": []
+        },
+        "allColumnOrder": {
+          "106000a0n0901": 0,
+          "1030c0c01000n": 1
+        }
+      }
+    },
+    "filter": null,
+    "showTitles": true,
+    "title": "Type matière",
+    "subtitle": "",
+    "footnote": "",
+    "disableNavMenu": false,
+    "showDetails": true,
+    "showDetailsExpression": false,
+    "visualization": "sn-table",
+    "version": "\"6.19.0\"",
+    "components": [
+      {
+        "key": "general",
+        "borderColor": {
+          "index": 1,
+          "color": "#ffffff",
+          "alpha": 1
+        },
+        "borderWidth": "5px"
+      },
+      {
+        "key": "theme",
+        "grid": {
+          "border": {
+            "index": 1,
+            "color": "#ffffff",
+            "alpha": 1
+          }
+        }
+      }
+    ],
+    "qLayoutExclude": {
+      "disabled": {
+        "qExtendsId": "",
+        "script": "",
+        "refLine": {
+          "refLines": [],
+          "dimRefLines": []
+        },
+        "plugins": [],
+        "showDisclaimer": true,
+        "barGrouping": {
+          "grouping": "grouped"
+        },
+        "orientation": "horizontal",
+        "scrollbar": "miniChart",
+        "scrollStartPos": 0,
+        "gridLine": {
+          "auto": true,
+          "spacing": 2
+        },
+        "dataPoint": {
+          "showLabels": false,
+          "showSegmentLabels": false,
+          "showTotalLabels": true
+        },
+        "color": {
+          "auto": false,
+          "mode": "byDimension",
+          "formatting": {
+            "numFormatFromTemplate": true
+          },
+          "useBaseColors": "off",
+          "paletteColor": {
+            "index": 6
+          },
+          "useDimColVal": true,
+          "useMeasureGradient": true,
+          "persistent": false,
+          "expressionIsColor": true,
+          "expressionLabel": "",
+          "measureScheme": "sg",
+          "reverseScheme": false,
+          "dimensionScheme": "12",
+          "autoMinMax": true,
+          "measureMin": 0,
+          "measureMax": 10,
+          "altLabel": "pGxqjN",
+          "byDimDef": {
+            "label": "pGxqjN",
+            "key": "pGxqjN",
+            "type": "libraryItem"
+          }
+        },
+        "legend": {
+          "show": true,
+          "dock": "auto",
+          "showTitle": true
+        },
+        "dimensionAxis": {
+          "continuousAuto": true,
+          "show": "all",
+          "label": "auto",
+          "dock": "near",
+          "axisDisplayMode": "auto",
+          "maxVisibleItems": 10
+        },
+        "preferContinuousAxis": true,
+        "measureAxis": {
+          "show": "all",
+          "dock": "near",
+          "spacing": 1,
+          "autoMinMax": true,
+          "minMax": "min",
+          "min": 0,
+          "max": 10
+        },
+        "tooltip": {
+          "auto": true,
+          "hideBasic": false,
+          "chart": {
+            "style": {
+              "size": "medium"
+            }
+          },
+          "data": {}
+        },
+        "showMiniChartForContinuousAxis": true
+      },
+      "quarantine": {
+        "straightTableColumnWidths": {
+          "qHyperCubeDef.columnWidths": [
+            {
+              "type": "auto",
+              "pixels": "200",
+              "percentage": "20"
+            },
+            {
+              "type": "auto",
+              "pixels": "200",
+              "percentage": "20"
+            }
+          ]
+        },
+        "tableRepresentation": {
+          "dimensions": {},
+          "measures": {}
+        },
+        "conditionalColoring": {
+          "measures": {}
+        },
+        "miniChartDef": {
+          "measures": {}
+        },
+        "conditionalShowHide": {
+          "measures": {},
+          "dimensions": {}
+        },
+        "supportedAutoMinMax": {
+          "measureAxis.min": 0,
+          "measureAxis.max": 10
+        }
+      }
+    },
+    "columns": null,
+    "totals": {
+      "show": false,
+      "position": "noTotals",
+      "label": "Totals"
+    },
+    "usePagination": false,
+    "accessibleHeader": false,
+    "multiline": {
+      "wrapTextInHeaders": true,
+      "wrapTextInCells": false
+    },
+    "hideHeader": true,
+    "nullValueRepresentation": {
+      "text": "-"
+    },
+    "enableChartExploration": false,
+    "chartExploration": {
+      "menuVisibility": "auto"
+    },
+    "masterVersion": 0.96
+  },
+  "qChildren": []
+}

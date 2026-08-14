@@ -1,0 +1,26 @@
+{
+  "qInfo": {
+    "qId": "RPDmVqw",
+    "qType": "dimension"
+  },
+  "qDim": {
+    "qGrouping": "N",
+    "qFieldDefs": [
+      "Mois"
+    ],
+    "qFieldLabels": [
+      "Mois"
+    ],
+    "qAlias": "Mois",
+    "title": "Mois",
+    "coloring": {
+      "changeHash": "0.8561742706613937",
+      "hasValueColors": false
+    }
+  },
+  "qMetaDef": {
+    "title": "Mois",
+    "description": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "qInfo": {
+    "qId": "dffe06fe-cf7c-4066-8fea-0e7f112a5947",
+    "qType": "measure"
+  },
+  "qMeasure": {
+    "qLabel": "Durée Moy. Traitement evol",
+    "qDef": "([Durée Moy. Traitement AC incl.]-[Durée Moy. Traitement AC excl.])\r\n/\n[Durée Moy. Traitement AC excl.]",
+    "qGrouping": "N",
+    "qExpressions": [],
+    "qActiveExpression": 0,
+    "qLabelExpression": "='Évolution de la durée moyenne de traitement'",
+    "qNumFormat": {
+      "qType": "F",
+      "qnDec": 2,
+      "qUseThou": 0,
+      "qFmt": "0.0%",
+      "qDec": ".",
+      "qThou": ","
+    },
+    "numFormatFromTemplate": true,
+    "coloring": {
+      "baseColor": {
+        "color": "#0F5568",
+        "index": -1
+      }
+    },
+    "isCustomFormatted": false
+  },
+  "qMetaDef": {
+    "title": "Durée Moy. Traitement evol",
+    "description": "Taux d'évolution de la durée moyenne de traitement entre l'année courant (ou sélectionnée) et l'année précédente.",
+    "tags": []
+  }
+}
