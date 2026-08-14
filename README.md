@@ -17,4 +17,3 @@ affaires du contentieux administratif
 
 Branch Name|Qlik application
 ---|---
-main|[https://ctie-qliksense-test.intranet.etat.lu/sense/app/0640a909-2458-466b-b7d3-daffa5352493](https://ctie-qliksense-test.intranet.etat.lu/sense/app/0640a909-2458-466b-b7d3-daffa5352493)
